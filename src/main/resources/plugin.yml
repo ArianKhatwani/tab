@@ -1,0 +1,16 @@
+name: DiamondLandTAB
+version: 1.0.0
+main: ru.diamondland.tab.DiamondLandTAB
+api-version: '1.21'
+author: Diamond Land
+description: Animated Christmas tab and sidebar for Diamond Land
+softdepend: [PlaceholderAPI]
+commands:
+  dltab:
+    description: DiamondLandTAB administration
+    usage: /dltab reload | prefix set <player> <text> | prefix remove <player>
+    permission: diamondlandtab.admin
+permissions:
+  diamondlandtab.admin:
+    description: Allows management of DiamondLandTAB
+    default: op

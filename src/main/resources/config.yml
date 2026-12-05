@@ -1,0 +1,41 @@
+# DiamondLandTAB 1.0.0
+# Colors use MiniMessage format in header/footer and legacy color codes in prefix text.
+settings:
+  update-ticks: 20
+  timezone: "Europe/Amsterdam"
+  show-player-prefix-in-tab: true
+  seasonal-themes: true
+  # If PlaceholderAPI and a clan plugin are installed, change this to that plugin's clan placeholder.
+  # Without PlaceholderAPI the sidebar displays "—".
+  clan-placeholder: "%clan_name%"
+
+header:
+  animation:
+    - "<gradient:#ff4d4d:#ffe08a><bold>✦ DIAMOND LAND ✦</bold></gradient>"
+    - "<gradient:#ffe08a:#55dd88><bold>✧ DIAMOND LAND ✧</bold></gradient>"
+    - "<gradient:#55dd88:#65d9ff><bold>❄ DIAMOND LAND ❄</bold></gradient>"
+    - "<gradient:#65d9ff:#ff4d4d><bold>✦ DIAMOND LAND ✦</bold></gradient>"
+  subtitle: "<white>🎄 <#ff7777>НОВОГОДНЕЕ ЧУДО</#ff7777> <white>• <#a7f3d0>Зима начинается здесь</#a7f3d0> ❄"
+  footer: "<#ffe08a>✧ play.diamondland.ru ✧</#ffe08a>"
+
+scoreboard:
+  title-animation:
+    - "<gradient:#ff5555:#ffe08a><bold>✦ DIAMOND LAND ✦</bold></gradient>"
+    - "<gradient:#ffe08a:#55dd88><bold>✧ DIAMOND LAND ✧</bold></gradient>"
+    - "<gradient:#55dd88:#65d9ff><bold>❄ DIAMOND LAND ❄</bold></gradient>"
+    - "<gradient:#65d9ff:#ff5555><bold>✦ DIAMOND LAND ✦</bold></gradient>"
+  lines:
+    - "<gray>☃ <white>%date%"
+    - "<dark_gray> "
+    - "<#ff7777>✦ <white>Игрок: <#ffe08a>%player%"
+    - "<#ff7777>✦ <white>Префикс: <#ffe08a>%prefix%"
+    - "<dark_gray>  "
+    - "<#ff7777>⚔ <white>Убийства: <#ffe08a>%kills%"
+    - "<#ff7777>☠ <white>Смерти: <#ffe08a>%deaths%"
+    - "<#ff7777>♧ <white>Клан: <#ffe08a>%clan%"
+    - "<dark_gray>   "
+    - "<#ff7777>✧ <white>Онлайн: <#ffe08a>%online%<gray>/<#ffe08a>%max_online%"
+    - "<#ff7777>◷ <white>Время: <#ffe08a>%time%"
+    - "<dark_gray>    "
+    - "<gradient:#ff7777:#ffe08a>✧ Счастливого Нового года! ✧</gradient>"
+    - "<#a7f3d0>play.diamondland.ru"
